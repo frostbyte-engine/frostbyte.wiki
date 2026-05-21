@@ -9,4 +9,4 @@ Note: _If an item is checked, it means there are no plans to change it._
 - [x] DataType member functions are cached in `frostbyte` (static function are cached in both)
 
 Unsure items: (_I am unsure as to whether we should change these things_)
-* RunService BindToRenderStep functions in `frostbyte` have custom error messages regardless of whether the task scheduler has resumed the thread (basically, `error"hi"` in Roblox emits custom error message while `task.wait();error"hi"` does not, whereas in `frostbyte` both instances emit the custom error message)
+* RunService BindToRenderStep functions in `frostbyte` have custom error messages regardless of whether the task scheduler has resumed the thread after initial execution (basically, `error"hi"` in Roblox emits custom error message while `task.wait();error"hi"` does not, whereas in `frostbyte` both instances emit the custom error message)
